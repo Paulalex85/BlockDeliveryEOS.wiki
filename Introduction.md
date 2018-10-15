@@ -1,1 +1,4 @@
-Intro
+Le secteur du transport permet le transport entre différents acteurs de produits variés. Souvent réalisé en voiture ou poids lourds, il s’est ensuite ouvert aux scooters pour la livraison de repas par des restaurants. 
+Puis récemment, le transport à vélo prend de plus en plus d’ampleur. Ces derniers, subissent l’ubérisation qui donne simplement un recul du droit du travail d’un siècle par des conditions avantageuses. Les sociétés de livraison à vélo comme Deliveroo, Foodora, UberEats, etc… profitent de leur position centrale dans le processus de livraison pour en abuser. Ils réduisent avec le temps de plus en plus la rémunération des livreurs à vélo augmentant la précarité de leur activité. Les vendeurs, subissent les règles et pressions de ces sociétés qui prennent une commission importante.
+
+La blockchain peut être la solution, car elle va permettre de supprimer l’intermédiaire qui est la plateforme de livraison. Ainsi la rémunération sera plus juste pour tous les membres de cette économie, mais aussi plus de liberté, car une situation qui correspondra mieux au statut d'auto entrepreneur que salariat déguisé.
