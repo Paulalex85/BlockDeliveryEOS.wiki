@@ -1,4 +1,4 @@
-Welcome to the Rideos wiki!
+Bienvenue sur le livre blanc de Rideos !
 
 Ce livre blanc a pour but de définir les caractéristiques et fonctionnalités d’un protocole blockchain à destination du secteur d’activité de la livraison. 
 
