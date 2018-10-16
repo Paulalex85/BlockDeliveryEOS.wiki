@@ -12,9 +12,11 @@ La réalisation de ce projet ce fait via des "smarts-contracts". Il s'agit d'un 
 
 ### Vendeurs
 
-Les vendeurs mettent en vente leurs produits sur la blockchain. Les vendeurs et leurs produits sont visibles par tout le monde car la blockchain est publique. Les ventes ne peuvent qu'être uniquement en monnaie interne. Il n'y a pas de frais sur la vente des produits contrairement aux autres acteurs du secteurs. 
+Les vendeurs mettent en vente leurs produits sur la blockchain. Les vendeurs et leurs produits sont visibles par tout le monde car la blockchain est publique. Les ventes ne peuvent être uniquement en monnaie interne. Il n'y a pas de frais sur la vente des produits contrairement aux autres acteurs du secteurs. 
 
 ### Acheteurs
+
+Les acheteurs achètent des produits d'un vendeur. Ils payent en cryptomonnaie ou en monnaie fiat ensuite transformé avec des outils tiers.
 
 
 
