@@ -1,0 +1,5 @@
+### Lancement de la monnaie 
+
+Dans une premier temps, au lieu de réaliser une ICO, la monnaie sera indexé à l'euro. Les différents acteurs ne sont pour le moment pas intéressés par le fait d'avoir une rémunération en cryptomonnaie mais en fiat. L'économie des cryptomonnaies à pour le moment peut d’intérêt pour payer des choses courantes de la vie alors qu'il s'agit de l'objectif principal des différents acteurs. 
+Ainsi, pour répondre à cela, il y aura la possibilité d'échanger la monnaie virtuelle en fiat. La quantité totale reste stockée pour pouvoir répondre à la demande. La monnaie est créé uniquement lorsqu'il n'y en a plus assez dans l'exchange lorsque des acteurs veulent en acheter ou dans le cas où des clients consomment. Ainsi, au fil de l'eau, le market cap de la cryptomonnaie va grandir. 
+Lorsque le projet aura atteint une taille certaine, le lien entre l'euro et le token sera rompu. Cela permettra au token de gagner en valeur au fil du temps en corrélation avec l'augmentation du nombre de clients et de vendeurs.
