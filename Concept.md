@@ -18,7 +18,7 @@ Les acheteurs achètent des produits d'un vendeur. Ils payent en cryptomonnaie o
 
 ### Livreurs 
 
-Les livreurs peuvent livrer avec le mode de transport de leur choix. Leur rémunération est à la course, il n'ont aucune affiliation avec la société qui met en relation les différents acteurs. L'objectif est une vrai situation d'auto entrepreneur avec une valorisation de leur connaissances professionnelles des clients et des vendeurs, un livreur avec de l'expérience aura un revenu supérieur par rapport à un débutant.
+Les livreurs peuvent livrer avec le mode de transport de leur choix. Leur rémunération est à la course, il n'ont aucune affiliation avec la société qui met en relation les différents acteurs. L'objectif est une vrai situation d'auto entrepreneur avec une valorisation de leur connaissances professionnelles des clients et des vendeurs, un livreur avec de l'expérience aura un revenu supérieur par rapport à un débutant. Comme pour les vendeurs, il n'y a pas de frais de livraisons. Ils reçoivent la rétribution financière en monnaie interne. 
 
 ### Livraison
 
