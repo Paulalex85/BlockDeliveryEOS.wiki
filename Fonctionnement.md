@@ -2,10 +2,22 @@
 
 1. La commande est initialisé par un des acteurs. Il contient le prix de la commande, le prix de la livraison, le délai pour livrer, la description texte de la commande. 
 
-2. Chaque acteur valide les termes de la commande ou peut l'annuler si cela ne lui convient pas. Le vendeur et l'acheteur envoient par la même occasion un hash qui sera utilisé plus tard.
-
-3. La commande est maintenant validé. Le vendeur valide l'étape quand la commande est prête.
+2. Chaque acteur valide les termes de la commande ou peut l'annuler si cela ne lui convient pas. Le vendeur et l'acheteur envoient par la même occasion un hash qui sera utilisé plus tard. L'acheteur paye à ce moment et le montant est bloqué dans le contrat. La commande est maintenant validé. Le vendeur valide l'étape quand la commande est prête.
 
 4. Le livreur récupère la commande, pour valider cette étape il doit entrer la clé correspondant au hash entré précédemment par le vendeur.
 
 5. Le livreur livre à l'acheteur, il doit entrer la clé correspondant au hash entré précédemment par l'acheteur. Sans cette étape, la commande reste bloqué et le montant de la vente ne peut être délivré au vendeur et livreur.
+
+### Annulation
+
+2 possibilités d'annuler la commande en cours : 
+- Avant que tout les acteurs valide la commande, n'importe qui peut annuler la commande pour signifier que cela ne correspond pas à leurs attentes.
+- L'acheteur peut annuler après la validation. Cependant la totalité du montant peut ne pas être remboursé. 
+
+### Recherche de livreur
+
+Dans le cas où on souhaite trouver un livreur aléatoirement, il est possible de mettre une offre pour réaliser la commande. On décrit le montant de la livraison et les livreurs présent sur la zone géographique pourront répondre à l'offre. Lorsque l'acheteur le décide, il prend le meilleur livreur. Le meilleur livreur est déterminé par celui qui a bloqué le plus de token dans la zone géographique et qui a répondu à l'offre. Le fait d'avoir mis une offre n'oblige pas l'acheteur à sélectionner le meilleur livreur, il peut parfaitement annuler son offre ou en créer une autre en sélectionnant le livreur de son choix.
+
+### Capacité de livraison 
+
+Pour pouvoir livrer, un livreur est obligé de bloquer un minimum de token dans la zone géographique. Le nombre de commande qu'il peut réaliser simultanément est déterminé par cette capacité. La capacité de livraison est déterminé par le rapport entre le nombre de token bloqué par le livreur et la totalité des tokens bloqué par les livreurs de la zone. A cela s'ajoute le nombre de commande de l'heure ou de la journée pour établir la capacité. Un livreur qui bloque ses tokens mais ne réalise aucune action sera pénalisé en faisant automatiquement débloquer ses tokens et en appliquant un délai avant de pouvoir bloquer des tokens et ainsi pouvoir livrer.
