@@ -21,3 +21,5 @@ Dans le cas où on souhaite trouver un livreur aléatoirement, il est possible d
 ### Capacité de livraison 
 
 Pour pouvoir livrer, un livreur est obligé de bloquer un minimum de token dans la zone géographique. Le nombre de commande qu'il peut réaliser simultanément est déterminé par cette capacité. La capacité de livraison est déterminé par le rapport entre le nombre de token bloqué par le livreur et la totalité des tokens bloqué par les livreurs de la zone. A cela s'ajoute le nombre de commande de l'heure ou de la journée pour établir la capacité. Un livreur qui bloque ses tokens mais ne réalise aucune action sera pénalisé en faisant automatiquement débloquer ses tokens et en appliquant un délai avant de pouvoir bloquer des tokens et ainsi pouvoir livrer.
+
+### Location de tokens
