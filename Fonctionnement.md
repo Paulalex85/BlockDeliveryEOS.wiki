@@ -23,3 +23,8 @@ Dans le cas où on souhaite trouver un livreur aléatoirement, il est possible d
 Pour pouvoir livrer, un livreur est obligé de bloquer un minimum de token dans la zone géographique. Le nombre de commande qu'il peut réaliser simultanément est déterminé par cette capacité. La capacité de livraison est déterminé par le rapport entre le nombre de token bloqué par le livreur et la totalité des tokens bloqué par les livreurs de la zone. A cela s'ajoute le nombre de commande de l'heure ou de la journée pour établir la capacité. Un livreur qui bloque ses tokens mais ne réalise aucune action sera pénalisé en faisant automatiquement débloquer ses tokens et en appliquant un délai avant de pouvoir bloquer des tokens et ainsi pouvoir livrer.
 
 ### Location de tokens
+
+Au lieu de bloquer ses tokens dans de zones géographiques dans l'optique de revendre des courses obtenus, il est possible de louer ses tokens à un taux d’intérêt. Leur mise à disposition n'est pas limitée par une zone géographique. Le taux d’intérêt est libre, la mise à disposition est limité dans le temps et il n'est possible d'annuler la mise à disposition uniquement si les 2 parties le souhaitent. Un livreur peut louer des tokens de loueurs différents.
+
+Le gain pour le loueur est calculé comme ceci : 
+(taux d'intérêt * nombre de tokens loué / nombre de tokens total) * prix de la livraison.
