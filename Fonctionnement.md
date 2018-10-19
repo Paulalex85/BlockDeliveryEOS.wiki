@@ -28,3 +28,5 @@ Au lieu de bloquer ses tokens dans de zones géographiques dans l'optique de rev
 
 Le gain pour le loueur est calculé comme ceci : 
 (taux d'intérêt * nombre de tokens loué / nombre de tokens total) * prix de la livraison.
+
+L'intérêt de cette location de tokens est que les nouveaux livreurs ou les livreurs occasionnels pourront livrer. En effet, l'achat de tokens ou être dans les listes de préférences n'est pas évident pour un nouveau livreur. Cela va ainsi permettre à ces utilisateur de participer à l'économie avant d'éventuellement réaliser un investissement de tokens ou d'augmenter ses relations avec les autres acteurs. 
