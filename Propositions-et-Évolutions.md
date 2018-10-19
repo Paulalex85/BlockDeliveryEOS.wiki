@@ -13,3 +13,5 @@ Pour récompenser les acteurs apportant de nouveaux utilisateurs, il serait impo
 L'intérêt pour les livreurs d'apporter des clients et des vendeurs est d’être dans les listes de préférences de ces acteurs. Cela va favoriser un commerce local avec des acteurs connu de chacun. Cela leur permettra aussi d'éviter de devoir passer par le système de recherche de commandes qui fait baisser les revenus. 
 
 ### Conflits  
+
+### KYC
