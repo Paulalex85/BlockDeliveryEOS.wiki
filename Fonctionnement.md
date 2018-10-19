@@ -30,3 +30,9 @@ Le gain pour le loueur est calculé comme ceci :
 (taux d'intérêt * nombre de tokens loué / nombre de tokens total) * prix de la livraison.
 
 L'intérêt de cette location de tokens est que les nouveaux livreurs ou les livreurs occasionnels pourront livrer. En effet, l'achat de tokens ou être dans les listes de préférences n'est pas évident pour un nouveau livreur. Cela va ainsi permettre à ces utilisateur de participer à l'économie avant d'éventuellement réaliser un investissement de tokens ou d'augmenter ses relations avec les autres acteurs. 
+
+### Liste de préférence et blackliste
+
+Chaque acteur pourra avoir une liste de préférence et une blackliste. Cela est plus pertinent pour les clients et les vendeurs. Ainsi, lors de la recherche automatique d'un livreur, le classement de la liste de préférence est prioritaire par rapport aux utilisateurs avec le plus de tokens. Ainsi, cela permettra de sélectionner les livreur de son choix. Un vendeur pourra forcer l'utilisation de sa liste de livreurs ou laisser le choix au client. 
+
+Une blackliste est aussi possible. Elle permet de bloquer les utilisateurs non désirable. En effet, si le livreur est présent dans la blackliste du vendeur ou du client, il ne pourra pas réaliser la livraison. Les raisons de l'ajout du livreur dans la blackliste sont propres aux acteurs. 
