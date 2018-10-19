@@ -8,4 +8,4 @@ Lorsque le projet aura atteint une taille certaine, le lien entre l'euro et le t
 
 ### Parrainage 
 
-Pour récompenser les acteurs apportant de nouveaux utilisateurs, il serait important de mettre en place une fonction de parrainage. Cela encouragerait les acteurs de le faire et ainsi augmenter le nombre d'utilisateurs du projet. Sur chaque acteur parrainé, il récupérerait une partie du CA pendant une durée limité en temps ou en nombre de commandes. Il est important de 
+Pour récompenser les acteurs apportant de nouveaux utilisateurs, il serait important de mettre en place une fonction de parrainage. Cela encouragerait les acteurs de le faire et ainsi augmenter le nombre d'utilisateurs du projet. Sur chaque acteur parrainé, il récupérerait une partie du CA pendant une durée limité en temps ou en nombre de commandes. Il est important de limiter dans le temps cette commission car il y a un risque que l'utilisateur préfère créer un nouveau compte et donc passer la commission à zéro. Pour que l'acteur accepte de payer cette commission il serait intéressant d'y trouver un avantage pour lui. 
