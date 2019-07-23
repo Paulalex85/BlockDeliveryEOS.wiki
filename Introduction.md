@@ -1,5 +1,15 @@
-Le secteur du transport correspond au déplacement de marchandises ou d'individus entre 2 points géographiques. Souvent réalisé en voiture ou poids lourds, il s’est ensuite ouvert aux scooters pour la livraison de repas par des restaurants. 
-Puis récemment, le transport à vélo prend de plus en plus d’ampleur. Ces derniers, subissent l’uberisation qui donne simplement un recul du droit du travail d’un siècle par des conditions avantageuses. Les sociétés de livraison à vélo comme Deliveroo, Foodora, UberEats, etc… profitent de leur position centrale dans le processus de livraison pour en abuser. Ils réduisent avec le temps de plus en plus la rémunération des livreurs à vélo augmentant la précarité de leur activité. Les vendeurs, subissent les règles et pressions de ces sociétés qui prennent une commission importante.
+Le secteur du transport de marchandises est un secteur qui emploi le plus de personne au monde. Il ne va cesser de croître dans les années à venir. Les différentes sociétés sont spécialisés par le type de transport qu'elles réalise : avion, train, poids-lourds, scooter, vélo. Dans les distances de transport les plus courtes, certaines sociétés profitent de leur position centrale dans le processus de livraison pour en abuser. Elles utilisent l’uberisation prônant auto-entreprenariat mais en gardant le lien de subordination sur leurs différents partenaires. Les rémunérations baissent, la dépendance augmente ainsi que leur pouvoir.
+
+La situation actuelle affiche les problèmes suivants pour chaque partie-prenante : 
+### Livreur
+* Dépendant des sociétés de livraison 
+* Rémunération en baisse
+* La livraison pour une société tierce ne permet pas l'amélioration de son carnet d'adresse
+* Difficulté pour lancer une activité auto-entrepreneuriale sans entreprises tierces (trop de démarches, besoin de clients, manque d'outils informatiques)
+
+### Vendeur
+
+### Acheteur
 
 La blockchain peut être la solution, car elle va permettre de supprimer l’intermédiaire qui est la plateforme de livraison. Ainsi la rémunération sera plus juste pour tous les membres de cette économie, mais aussi plus de liberté, une situation qui correspondra mieux au statut d'auto entrepreneur que salariat déguisé. Cela permet aussi une ouverture de cette économie aux autres modes de livraison.
 
