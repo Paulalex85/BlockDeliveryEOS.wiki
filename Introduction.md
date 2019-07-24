@@ -1,6 +1,8 @@
 Le secteur du transport de marchandises est un secteur qui emploi le plus de personne au monde. Il ne va cesser de croître dans les années à venir. Les différentes sociétés sont spécialisés par le type de transport qu'elles réalise : avion, train, poids-lourds, scooter, vélo. Dans les distances de transport les plus courtes, certaines sociétés profitent de leur position centrale dans le processus de livraison pour en abuser. Elles utilisent l’uberisation prônant auto-entreprenariat mais en gardant le lien de subordination sur leurs différents partenaires. Les rémunérations baissent, la dépendance augmente ainsi que leur pouvoir.
 
-La situation actuelle affiche les problèmes suivants pour chaque partie-prenante : 
+La situation actuelle affiche les problèmes suivants pour chaque intervenant : 
+* La société de livraison possède les données personnelles des acteurs et peut les revendre
+
 ### Livreur
 * Dépendant des sociétés de livraison 
 * Rémunération en baisse
@@ -8,6 +10,8 @@ La situation actuelle affiche les problèmes suivants pour chaque partie-prenant
 * Difficulté pour lancer une activité auto-entrepreneuriale sans entreprises tierces (trop de démarches, besoin de clients, manque d'outils informatiques)
 
 ### Vendeur
+* Les commissions prélevées par la société sont élevées
+
 
 ### Acheteur
 
